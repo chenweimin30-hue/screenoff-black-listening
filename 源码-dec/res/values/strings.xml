@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_settings_short">设置与诊断</string>
+    <string name="shortcut_settings_long">打开黑屏听剧设置页</string>
+</resources>
